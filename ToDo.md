@@ -1,1 +1,2 @@
-* End-to-End RSA Encryption https://github.com/zarat/Blabl/issues/1
+* RSA Encryption https://github.com/zarat/Blabl/issues/1
+* AES Encryption https://github.com/zarat/Blabl/issues/2
