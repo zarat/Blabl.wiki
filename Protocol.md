@@ -13,16 +13,14 @@ This is a protocol overview to Blabl
 `Server => signup( OK )`
 
 `Server => login( OK )`
-
-`Client => publickey( ClientPublicKey )`
-
-`Server => publickey( OK )`
                                       
 - Login
 
 `Client => login( ServerPublicKey( Pass ) )`
 
 `Server => login( OK ) `
+
+- Flow
 
 `Client => publickey( ClientPublicKey )`
 
