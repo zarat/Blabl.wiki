@@ -1,4 +1,4 @@
-This is a protocol overview to Blabl
+This is a first POC protocol overview
 
 - Session Initiation
 
