@@ -26,4 +26,4 @@ This is a first POC protocol overview
 
   Server => publickey( OK )
 
-Conversation is encrypted
+- Encrypted conversation
