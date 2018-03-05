@@ -25,3 +25,5 @@ This is a first POC protocol overview
   Client => publickey( ClientPublicKey )
 
   Server => publickey( OK )
+
+  CONVERSATION IS ENCRYPTED
