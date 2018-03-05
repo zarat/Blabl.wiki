@@ -20,7 +20,7 @@ This is a first POC protocol overview
 
   Server => login( OK )
 
-- Flow
+- Finish
 
   Client => publickey( ClientPublicKey )
 
