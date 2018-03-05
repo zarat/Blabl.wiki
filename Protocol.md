@@ -1,11 +1,11 @@
 This is a protocol overview to Blabl
 
--- Session Initiation --
+- Session Initiation
 
     Client => test( test )
     Server => test( ServerPublicKey )
 
---- Signup ---
+- Signup
 
     Client => signup( ServerPublicKey( Pass ) )
     Server => signup( OK )
@@ -13,7 +13,7 @@ This is a protocol overview to Blabl
     Client => publickey( ClientPublicKey )
     Server => publickey( OK )
                                       
---- Login --- 
+- Login
 
     Client => login( ServerPublicKey( Pass ) )
     Server => login( OK ) 
