@@ -2,26 +2,26 @@ This is a protocol overview to Blabl
 
 - Session Initiation
 
-Client => test( test )
+  Client => test( test )
 
-Server => test( ServerPublicKey )
+  Server => test( ServerPublicKey )
 
 - Signup
 
-Client => signup( ServerPublicKey( Pass ) )
+  Client => signup( ServerPublicKey( Pass ) )
 
-Server => signup( OK )
+  Server => signup( OK )
 
-Server => login( OK )
+  Server => login( OK )
                                       
 - Login
 
-Client => login( ServerPublicKey( Pass ) )
+  Client => login( ServerPublicKey( Pass ) )
 
-Server => login( OK )
+  Server => login( OK )
 
 - Flow
 
-Client => publickey( ClientPublicKey )
+  Client => publickey( ClientPublicKey )
 
-Server => publickey( OK )
+  Server => publickey( OK )
