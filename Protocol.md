@@ -1,6 +1,6 @@
 This is a first POC protocol overview
 
-- Session Initiation
+- Initiation
 
   Client => test( test )
 
