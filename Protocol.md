@@ -1,4 +1,4 @@
-# This is a first POC protocol overview
+# Session initialisation
 
 - Initiation
 
