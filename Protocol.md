@@ -1,4 +1,4 @@
-This is a first POC protocol overview
+# This is a first POC protocol overview
 
 - Initiation
 
@@ -29,3 +29,5 @@ This is a first POC protocol overview
 - Encrypted conversation
 
   Alle darauf folgenden Nachrichten werden in jeweils 100 Byte lange Strings geteilt und mit dem öffenlichen Key des Gegenüber verschlüsselt.
+
+# File upload
